@@ -77,11 +77,10 @@ nav ul {
   list-style: none;
 }
 
-/* --- Section spacing (About, Skills, Portfolio, etc.) --- */
 .section {
   min-height: 100vh;
   min-height: 100dvh;
-  /* dynamic viewport: följer synlig höjd på mobil */
+
   padding: 3rem 0;
   display: flex;
   align-items: center;
@@ -105,7 +104,6 @@ nav ul {
   border-radius: 0.5rem;
 }
 
-/* --- Portfolio (projects) --- */
 .portfolio .project {
   display: flex;
   flex-direction: column;
