@@ -12,7 +12,7 @@
 }
 
 * {
-  outline: 1px solid red;
+  outline: 1px solid rgb(209, 206, 206);
 }
 
 html {
@@ -36,7 +36,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1.5rem 0;
+  padding: 1rem 0;
 }
 
 .hero {
@@ -73,11 +73,19 @@ header {
 
 nav ul {
   display: flex;
-  gap: 2rem;
+  gap: 1rem;
   list-style: none;
 }
 
 @media (min-width: 768px) {
+  header {
+    padding: 1.5rem 0;
+  }
+
+  nav ul {
+    gap: 2rem;
+  }
+
   .hero-inner {
     flex-direction: row;
     gap: 2rem;
