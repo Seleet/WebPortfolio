@@ -1,4 +1,5 @@
 :root {
+  --font: "DM Sans", system-ui, sans-serif;
   --bg: #f0eee7;
   --text: #3f1919;
   --card-bg: rgba(63, 25, 25, 0.06);
@@ -32,7 +33,7 @@ html {
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: var(--font);
   line-height: 1.5;
   background: var(--bg);
   color: var(--text);
@@ -70,6 +71,14 @@ header {
 .hero-text {
   flex: 1;
   min-width: 280px;
+}
+
+.hero-title {
+  margin-bottom: 4rem;
+}
+
+.hero-buttons {
+  margin-top: 2rem;
 }
 
 .hero-portrait {
@@ -267,6 +276,16 @@ nav a:hover {
     flex-wrap: nowrap;
   }
 
+  .hero-title {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 6rem;
+  }
+
+  .hero-buttons {
+    margin-top: 3rem;
+  }
+
   .skills-content {
     grid-template-columns: repeat(3, 1fr);
     gap: 1.5rem;
@@ -342,6 +361,15 @@ nav a:hover {
 
   .hero-inner {
     gap: 4rem;
+  }
+
+  .hero-title {
+    font-size: 4.5rem;
+    margin-bottom: 8rem;
+  }
+
+  .hero-buttons {
+    margin-top: 4rem;
   }
 
   .skills-content {
