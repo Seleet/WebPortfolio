@@ -77,6 +77,19 @@ nav ul {
   list-style: none;
 }
 
+/* --- Section spacing (About, Skills, Portfolio, etc.) --- */
+.section {
+  min-height: 100vh;
+  min-height: 100dvh;
+  /* dynamic viewport: följer synlig höjd på mobil */
+  padding: 3rem 0;
+  display: flex;
+  align-items: center;
+}
+
+.section .container {
+  width: 100%;
+}
 
 .skills-content {
   display: grid;
@@ -97,11 +110,11 @@ nav ul {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  margin-top: 2rem;
+  margin-top: 6rem;
 }
 
 .portfolio .project:first-of-type {
-  margin-top: 1rem;
+  margin-top: 2.5rem;
 }
 
 .project-image img {
@@ -112,6 +125,10 @@ nav ul {
 }
 
 @media (min-width: 768px) {
+  .section {
+    padding: 4rem 0;
+  }
+
   header {
     padding: 1.5rem 0;
   }
@@ -140,11 +157,11 @@ nav ul {
     flex-direction: row;
     align-items: center;
     gap: 2rem;
-    margin-top: 3rem;
+    margin-top: 6.5rem;
   }
 
   .portfolio .project:first-of-type {
-    margin-top: 1.5rem;
+    margin-top: 3rem;
   }
 
   .project-text {
@@ -163,6 +180,10 @@ nav ul {
 }
 
 @media (min-width: 1024px) {
+  .section {
+    padding: 5rem 0;
+  }
+
   header {
     padding: 2rem 0;
   }
@@ -186,10 +207,10 @@ nav ul {
 
   .portfolio .project {
     gap: 3rem;
-    margin-top: 3.5rem;
+    margin-top: 8rem;
   }
 
   .portfolio .project:first-of-type {
-    margin-top: 2rem;
+    margin-top: 3.5rem;
   }
 }
