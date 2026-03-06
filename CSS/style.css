@@ -77,6 +77,11 @@ nav ul {
   list-style: none;
 }
 
+nav a {
+  color: inherit;
+  text-decoration: none;
+}
+
 .section {
   min-height: 100vh;
   min-height: 100dvh;
