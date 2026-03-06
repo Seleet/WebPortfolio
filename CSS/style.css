@@ -161,3 +161,35 @@ nav ul {
     width: 100%;
   }
 }
+
+@media (min-width: 1024px) {
+  header {
+    padding: 2rem 0;
+  }
+
+  nav ul {
+    gap: 2.5rem;
+  }
+
+  .hero-inner {
+    gap: 4rem;
+  }
+
+  .skills-content {
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .skill-card {
+    padding: 1.5rem;
+  }
+
+  .portfolio .project {
+    gap: 3rem;
+    margin-top: 3.5rem;
+  }
+
+  .portfolio .project:first-of-type {
+    margin-top: 2rem;
+  }
+}
