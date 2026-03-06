@@ -1,185 +1,194 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Martin Selin Web Portfolio</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
 
-  <body>
-    <header>
-      <div class="container">
-        <nav>
-          <ul>
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#testimonials">Testimonials</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Martin Selin Web Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h1 class="hero-title">Hi, I'm Martin</h1>
+          <p>.NET student focused on ASP.NET Core & Azure</p>
+          <p>I build real projects and run my own server environment.</p>
+          <div class="hero-buttons">
+            <button>Learn more about me</button>
+            <button>Download CV</button>
+            <button>Contact me</button>
+          </div>
+        </div>
+        <div class="hero-portrait">
+          <img src="assets/portr.png" alt="Portrait picture of Martin Selin" />
+        </div>
       </div>
-    </header>
+    </div>
+  </section>
 
-    <section class="hero" id="hero">
+  <main>
+    <section class="about section" id="about">
       <div class="container">
-        <div class="hero-inner">
-          <div class="hero-text">
-            <h1 class="hero-title">Hi, I'm Martin</h1>
-            <p>.NET student focused on ASP.NET Core & Azure</p>
-            <p>I build real projects and run my own server environment.</p>
-            <div class="hero-buttons">
-              <button>Learn more about me</button>
-              <button>Download CV</button>
-              <button>Contact me</button>
-            </div>
-          </div>
-          <div class="hero-portrait">
-            <img
-              src="assets/portr.png"
-              alt="Portrait picture of Martin Selin"
-            />
-          </div>
+        <h2>About Me</h2>
+        <div class="about-content">
+          <p>
+            I am a .NET student with a strong interest in web development,
+            backend, and clean design.
+          </p>
+          <p>
+            Passionated. Educated Chef, worked a year. Horrible conditiions.
+            Work at Industrial, dreamjob for a while. Trying to find out
+            what.. steadyy income job times made Sports, hobbyes easy. years
+            passed, had child. now 14yo. Oppertunity to passionate work. also
+            sleep important. Was curious about computers since C64. wanted
+            Amiga Amos kit game development Desert Strike. First PC 386.
+          </p>
         </div>
       </div>
     </section>
 
-    <main>
-      <section class="about section" id="about">
-        <div class="container">
-          <h2>About Me</h2>
-          <div class="about-content">
-            <p>
-              I am a .NET student with a strong interest in web development,
-              backend, and clean design.
-            </p>
-            <p>
-              Passionated. Educated Chef, worked a year. Horrible conditiions.
-              Work at Industrial, dreamjob for a while. Trying to find out
-              what.. steadyy income job times made Sports, hobbyes easy. years
-              passed, had child. now 14yo. Oppertunity to passionate work. also
-              sleep important. Was curious about computers since C64. wanted
-              Amiga Amos kit game development Desert Strike. First PC 386.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="skills section" id="skills">
-        <div class="container">
-          <h2>Skills</h2>
-          <div class="skills-content">
-            <div class="skill-card">HTML</div>
-            <div class="skill-card">CSS</div>
-            <div class="skill-card">JavaScript</div>
-            <div class="skill-card">C#</div>
-            <div class="skill-card">.NET</div>
-            <div class="skill-card">SQL</div>
-          </div>
-        </div>
-      </section>
-
-      <section class="portfolio section" id="portfolio">
-        <div class="container">
-          <h2>Portfolio</h2>
-
-          <article class="project">
-            <div class="project-text">
-              <h3>JurassiC# Park</h3>
-              <p>
-                A playful school project built with HTML and CSS. Focus on
-                layout, styling, and visual identity.
-              </p>
-              <a href="#">View Project</a>
-            </div>
-
-            <div class="project-image">
-              <img
-                src="assets/jurassicpark.png"
-                alt="Screenshot of JurassiC# Park project"
-              />
-            </div>
-          </article>
-
-          <article class="project project--reversed">
-            <div class="project-text">
-              <h3>Megadev Ubunto Server and Medagev.se.</h3>
-              <p>
-                Bought an HP Elitedesk from Tradera and turned it into an Ubunto
-                Homeserver. Bought DNS from and have started to create basic
-                websites and basic web api. Pland on turning it into backend
-                homebrew apps. Docker.
-              </p>
-              <a href="#">View Project</a>
-            </div>
-
-            <div class="project-image">
-              <img
-                src="assets/serverproject.png"
-                alt="Screenshot of portfolio website"
-              />
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-text">
-              <h3>RC car 400m pacer project.-</h3>
-              <p>
-                Started an RCar 400m pacer project. Wavelights alternative.
-                Arduino, Raspberry Pi, AI-cam. Follow white lines. Sunlight,
-                headless laptop, glare. speed .
-              </p>
-              <a href="#">View Project</a>
-            </div>
-
-            <div class="project-image">
-              <img src="assets/trackpacer.png" alt="Photo of RC-cvar" />
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="testemonials section" id="testimonials">
-        <div class="container">
-          <h2>Testimonials</h2>
-          <div class="testimonials-list">
-            <article class="testimonial">
-              <blockquote>
-                Martin delivered a solid solution and was easy to work with. Would recommend.
-              </blockquote>
-              <footer class="testimonial-author">
-                <img src="assets/testimonialportrait.png" alt="" width="60" height="60" />
-                <span>— Anna K., Course coordinator</span>
-              </footer>
-            </article>
-            <article class="testimonial">
-              <blockquote>
-                Great problem-solving skills and always on time. A real team player.
-              </blockquote>
-              <footer class="testimonial-author">
-                <img src="assets/testimonialportrait.png" alt="" width="60" height="60" />
-                <span>— Erik L., Developer</span>
-              </footer>
-            </article>
-            <article class="testimonial">
-              <blockquote>
-                Professional and thorough. The project exceeded our expectations.
-              </blockquote>
-              <footer class="testimonial-author">
-                <img src="assets/testimonialportrait.png" alt="" width="60" height="60" />
-                <span>— Maria S., Project lead</span>
-              </footer>
-            </article>
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer id="contact">
+    <section class="skills section" id="skills">
       <div class="container">
-        <p>© 2026 Martin Selin</p>
+        <h2>Skills</h2>
+        <div class="skills-content">
+          <div class="skill-card">HTML</div>
+          <div class="skill-card">CSS</div>
+          <div class="skill-card">JavaScript</div>
+          <div class="skill-card">C#</div>
+          <div class="skill-card">.NET</div>
+          <div class="skill-card">SQL</div>
+        </div>
       </div>
-    </footer>
-  </body>
+    </section>
+
+    <section class="portfolio section" id="portfolio">
+      <div class="container">
+        <h2>Portfolio</h2>
+
+        <article class="project">
+          <div class="project-text">
+            <h3>JurassiC# Park</h3>
+            <p>
+              A playful school project built with HTML and CSS. Focus on
+              layout, styling, and visual identity.
+            </p>
+            <a href="#">View Project</a>
+          </div>
+
+          <div class="project-image">
+            <img src="assets/jurassicpark.png" alt="Screenshot of JurassiC# Park project" />
+          </div>
+        </article>
+
+        <article class="project project--reversed">
+          <div class="project-text">
+            <h3>Megadev Ubunto Server and Medagev.se.</h3>
+            <p>
+              Bought an HP Elitedesk from Tradera and turned it into an Ubunto
+              Homeserver. Bought DNS from and have started to create basic
+              websites and basic web api. Pland on turning it into backend
+              homebrew apps. Docker.
+            </p>
+            <a href="#">View Project</a>
+          </div>
+
+          <div class="project-image">
+            <img src="assets/serverproject.png" alt="Screenshot of portfolio website" />
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-text">
+            <h3>RC car 400m pacer project.-</h3>
+            <p>
+              Started an RCar 400m pacer project. Wavelights alternative.
+              Arduino, Raspberry Pi, AI-cam. Follow white lines. Sunlight,
+              headless laptop, glare. speed .
+            </p>
+            <a href="#">View Project</a>
+          </div>
+
+          <div class="project-image">
+            <img src="assets/trackpacer.png" alt="Photo of RC-cvar" />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="testemonials section" id="testimonials">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <div class="testimonials-list">
+          <article class="testimonial">
+            <blockquote>
+              Martin delivered a solid solution and was easy to work with. Would recommend.
+            </blockquote>
+            <footer class="testimonial-author">
+              <img src="assets/testimonialportrait.png" alt="" width="60" height="60" />
+              <span>— Anna K., Course coordinator</span>
+            </footer>
+          </article>
+          <article class="testimonial">
+            <blockquote>
+              Great problem-solving skills and always on time. A real team player.
+            </blockquote>
+            <footer class="testimonial-author">
+              <img src="assets/testimonialportrait.png" alt="" width="60" height="60" />
+              <span>— Erik L., Developer</span>
+            </footer>
+          </article>
+          <article class="testimonial">
+            <blockquote>
+              Professional and thorough. The project exceeded our expectations.
+            </blockquote>
+            <footer class="testimonial-author">
+              <img src="assets/testimonialportrait.png" alt="" width="60" height="60" />
+              <span>— Maria S., Project lead</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="section-intro">Send a message - I'll get back to you as soon as I can.</p>
+        <form class="contact-form" action="https://formsubmit.co/2cda2b5878a2d2b95a1c1c20db6341eb" method="POST">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button type="submit" class="btn-submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>© 2026 Martin Selin</p>
+    </div>
+  </footer>
+</body>
+
 </html>
