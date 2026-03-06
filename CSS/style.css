@@ -77,6 +77,21 @@ nav ul {
   list-style: none;
 }
 
+
+.skills-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.skill-card {
+  padding: 1rem;
+  text-align: center;
+  background: rgba(63, 25, 25, 0.06);
+  border-radius: 0.5rem;
+}
+
 @media (min-width: 768px) {
   header {
     padding: 1.5rem 0;
@@ -90,5 +105,15 @@ nav ul {
     flex-direction: row;
     gap: 2rem;
     flex-wrap: nowrap;
+  }
+
+  .skills-content {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .skill-card {
+    padding: 1.25rem;
   }
 }
