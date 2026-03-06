@@ -6,6 +6,7 @@
   --border: rgba(63, 25, 25, 0.25);
   --focus-ring: rgba(63, 25, 25, 0.5);
   --muted-opacity: 0.85;
+  --nav-hover: rgba(63, 25, 25, 0.08);
 }
 
 *,
@@ -92,6 +93,13 @@ nav a {
   text-decoration: none;
   font-size: 0.875rem;
   white-space: nowrap;
+  padding: 0.35rem 0.5rem;
+  border-radius: 0.35rem;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+nav a:hover {
+  background-color: var(--nav-hover);
 }
 
 .section {
