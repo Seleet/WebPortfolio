@@ -507,3 +507,14 @@ footer .container {
   font-size: 0.8em;
   opacity: var(--muted-opacity);
 }
+
+@media (max-width: 430px) {
+  nav ul {
+    gap: 0.25rem;
+  }
+
+  nav a {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.35rem;
+  }
+}
