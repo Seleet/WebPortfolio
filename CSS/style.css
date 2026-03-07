@@ -306,6 +306,10 @@ nav a:hover {
 }
 
 
+.contact.section {
+  padding-bottom: 0;
+}
+
 .contact .section-intro {
   margin-top: 0.5rem;
   margin-bottom: 1.5rem;
@@ -368,6 +372,10 @@ nav a:hover {
 @media (min-width: 768px) {
   .section {
     padding: 4rem 0;
+  }
+
+  .contact.section {
+    padding-bottom: 0;
   }
 
   header {
@@ -496,11 +504,29 @@ nav a:hover {
   .contact-form {
     max-width: 36rem;
   }
+
+  .footer-inner {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    gap: 2rem;
+  }
+
+  .footer-social__link img {
+    width: 40px;
+    height: 40px;
+  }
+
 }
 
 @media (min-width: 1024px) {
   .section {
     padding: 5rem 0;
+  }
+
+  .contact.section {
+    padding-bottom: 0;
   }
 
   header {
@@ -570,23 +596,49 @@ nav a:hover {
   .contact-form {
     max-width: 42rem;
   }
+
+  .footer-social__link img {
+    width: 48px;
+    height: 48px;
+  }
 }
 
 footer .container {
-  padding-top: 1.5rem;
+  padding-top: 0;
   padding-bottom: 1.5rem;
 }
 
 .footer-inner {
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.5rem;
 }
 
 .footer-copyright {
   margin: 0;
+}
+
+
+.footer-social__link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.footer-social__link:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+.footer-social__link img {
+  display: block;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
 }
 
 .weather-widget {
