@@ -7,7 +7,9 @@
   <title>Martin Selin Web Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 
@@ -188,10 +190,16 @@
     </section>
   </main>
   <footer>
-    <div class="container">
-      <p>© 2026 Martin Selin</p>
+    <div class="container footer-inner">
+      <p class="footer-copyright">© 2026 Martin Selin</p>
+      <div class="weather-widget" title="Väder i Höganäs">
+        <img class="weather-widget__icon" src="" alt="" hidden />
+        <span class="weather-widget__temp"></span>
+        <span class="weather-widget__city">Höganäs</span>
+      </div>
     </div>
   </footer>
+  <script src="js/weather.js"></script>
 </body>
 
 </html>

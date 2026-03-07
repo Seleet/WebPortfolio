@@ -423,3 +423,52 @@ nav a:hover {
     max-width: 42rem;
   }
 }
+
+footer .container {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer-copyright {
+  margin: 0;
+}
+
+.weather-widget {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 1.25rem;
+  background: var(--card-bg);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.weather-widget--active {
+  background: rgba(63, 25, 25, 0.1);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.weather-widget__icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  display: block;
+}
+
+.weather-widget__temp {
+  white-space: nowrap;
+}
+
+.weather-widget__city {
+  font-size: 0.8em;
+  opacity: var(--muted-opacity);
+}
