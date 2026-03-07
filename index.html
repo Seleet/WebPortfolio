@@ -37,8 +37,8 @@
           <div class="hero-portrait">
             <img src="assets/portr.png" alt="Portrait picture of Martin Selin" />
           </div>
-          <p>.NET student focused on ASP.NET Core & Azure</p>
-          <p>I build real projects and run my own server environment.</p>
+          <p><span class="hero-highlight">.NET</span> student focused on <span class="hero-accent">ASP.NET</span> Core & Azure</p>
+          <p>I build real projects and run my own <span class="hero-emphasis">server</span> environment.</p>
           <div class="hero-buttons">
             <a href="#about" class="hero-buttons__btn">Learn more about me</a>
             <a href="assets/cv.pdf" class="hero-buttons__btn" download="Martin_Selin_CV.pdf">Download CV</a>
@@ -55,16 +55,43 @@
         <h2>About Me</h2>
         <div class="about-content">
           <p>
-            I am a .NET student with a strong interest in web development,
-            backend, and clean design.
+            I am a .NET student with a strong interest in web development, backend systems, and clean design.
           </p>
+
           <p>
-            Passionated. Educated Chef, worked a year. Horrible conditiions.
-            Work at Industrial, dreamjob for a while. Trying to find out
-            what.. steadyy income job times made Sports, hobbyes easy. years
-            passed, had child. now 14yo. Oppertunity to passionate work. also
-            sleep important. Was curious about computers since C64. wanted
-            Amiga Amos kit game development Desert Strike. First PC 386.
+            My professional journey started in a completely different field. I trained as a chef and worked in
+            restaurants for about a year after finishing chef school. The work meant long hours, low pay, and working
+            when everyone else was free. After a while I realized it was not the life I wanted long term.
+          </p>
+
+          <p>
+            I moved into industrial work instead. The idea was to earn a stable income while taking time to think about
+            what I really wanted to study and work with. I stayed in the industry for many years, built a stable life,
+            and started a family with my wife and our child. However, shift work — especially nights and weekends —
+            eventually started affecting my sleep and made me rethink my long-term career path.
+          </p>
+
+          <p>
+            My interest in computers goes much further back. My first computer was a Commodore 64. Later, when I spent
+            time playing games on the Amiga, I discovered the programming environment AMOS. A friend and I became
+            excited about the idea of buying it and trying to build our own Desert Strike–style game. We didn’t have the
+            money for it at the time, but the idea of creating things with computers stuck with me.
+          </p>
+
+          <p>
+            We also spent a lot of time hanging around the local computer store, looking at the machines running Windows
+            3.11 and dreaming about owning one ourselves.
+          </p>
+
+          <p>
+            Years later, when my child became older and more independent, I finally had the opportunity to change
+            direction. With support from Sweden’s omställningsstöd, I decided to pursue something I had always been
+            curious about: technology and software development.
+          </p>
+
+          <p>
+            Today I focus on .NET development, web technologies, and backend systems. I enjoy building real projects,
+            understanding how systems work under the hood, and continuously improving my skills as a developer.
           </p>
         </div>
       </div>
@@ -74,12 +101,57 @@
       <div class="container">
         <h2>Skills</h2>
         <div class="skills-content">
-          <div class="skill-card">HTML</div>
-          <div class="skill-card">CSS</div>
-          <div class="skill-card">JavaScript</div>
-          <div class="skill-card">C#</div>
-          <div class="skill-card">.NET</div>
-          <div class="skill-card">SQL</div>
+          <div class="skill-group">
+            <img src="assets/htmljscss.png" alt="HTML, CSS, JavaScript" class="skill-group__img" />
+            <h3 class="skill-group__title">Frontend</h3>
+            <div class="skill-group__list">
+              <div class="skill-card">
+                <span class="skill-card__name">HTML</span>
+                <p class="skill-card__desc">Semantics, accessibility</p>
+              </div>
+              <div class="skill-card">
+                <span class="skill-card__name">CSS</span>
+                <p class="skill-card__desc">Layout, responsive, Grid & Flexbox</p>
+              </div>
+              <div class="skill-card">
+                <span class="skill-card__name">JavaScript</span>
+                <p class="skill-card__desc">Vanilla JS, web</p>
+              </div>
+            </div>
+            <a href="#portfolio" class="skill-group__link">See in portfolio</a>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group__logos">
+              <img src="assets/csharp.png" alt="C#" class="skill-group__img" />
+              <img src="assets/asp.png" alt="ASP.NET" class="skill-group__img" />
+              <img src="assets/dotnetlogo.png" alt=".NET" class="skill-group__img" />
+            </div>
+            <h3 class="skill-group__title">Backend</h3>
+            <div class="skill-group__list">
+              <div class="skill-card">
+                <span class="skill-card__name">C#</span>
+                <p class="skill-card__desc">Structured code, APIs</p>
+              </div>
+              <div class="skill-card">
+                <span class="skill-card__name">.NET</span>
+                <p class="skill-card__desc">ASP.NET Core, Azure</p>
+              </div>
+            </div>
+            <a href="#portfolio" class="skill-group__link">See in portfolio</a>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group__logos">
+              <img src="assets/sqlserver.png" alt="SQL Server" class="skill-group__img" />
+              <img src="assets/ssms.png" alt="SSMS" class="skill-group__img" />
+            </div>
+            <h3 class="skill-group__title">Data</h3>
+            <div class="skill-group__list">
+              <div class="skill-card">
+                <span class="skill-card__name">SQL</span>
+                <p class="skill-card__desc">Databases, queries</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -192,7 +264,7 @@
   <footer>
     <div class="container footer-inner">
       <p class="footer-copyright">© 2026 Martin Selin</p>
-      <div class="weather-widget" title="Väder i Höganäs">
+      <div class="weather-widget" title="Weather in Höganäs">
         <img class="weather-widget__icon" src="" alt="" hidden />
         <span class="weather-widget__temp"></span>
         <span class="weather-widget__city">Höganäs</span>
