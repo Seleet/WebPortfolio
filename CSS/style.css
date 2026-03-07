@@ -84,7 +84,8 @@ header {
   gap: 0.75rem;
 }
 
-.hero-buttons button {
+.hero-buttons__btn {
+  display: inline-block;
   padding: 0.6rem 1.25rem;
   font-family: var(--font);
   font-size: 0.95rem;
@@ -93,17 +94,18 @@ header {
   background: var(--bg);
   border: 2px solid var(--border);
   border-radius: 0.5rem;
+  text-decoration: none;
   cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
-.hero-buttons button:first-child {
+.hero-buttons__btn:first-child {
   background: var(--text);
   color: var(--bg);
   border-color: var(--text);
 }
 
-.hero-buttons button:hover {
+.hero-buttons__btn:hover {
   background: var(--text);
   color: var(--bg);
   border-color: var(--text);
