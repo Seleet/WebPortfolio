@@ -10,6 +10,9 @@
   --nav-hover: rgba(63, 25, 25, 0.08);
   --widget-active-bg: rgba(63, 25, 25, 0.1);
   --widget-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  --radius: 0.5rem;
+  --contact-gap-top: 200px;
+  --contact-gap-bottom: 100px;
 }
 
 *,
@@ -50,6 +53,7 @@ header {
 
 .hero {
   min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   align-items: center;
 }
@@ -110,7 +114,7 @@ header {
   color: var(--text);
   background: var(--bg);
   border: 2px solid var(--border);
-  border-radius: 0.5rem;
+  border-radius: var(--radius);
   text-decoration: none;
   cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
@@ -175,6 +179,12 @@ nav a:hover {
   width: 100%;
 }
 
+.about.section {
+  min-height: auto;
+  padding-top: 0;
+  align-items: flex-start;
+}
+
 .skills-content {
   display: grid;
   grid-template-columns: 1fr;
@@ -234,7 +244,7 @@ nav a:hover {
 .skill-card {
   padding: 1rem;
   background: var(--card-bg);
-  border-radius: 0.5rem;
+  border-radius: var(--radius);
 }
 
 .skill-card__name {
@@ -265,7 +275,7 @@ nav a:hover {
   width: 100%;
   height: auto;
   display: block;
-  border-radius: 0.5rem;
+  border-radius: var(--radius);
 }
 
 .testimonials-list {
@@ -278,7 +288,7 @@ nav a:hover {
 .testimonial {
   padding: 1.25rem;
   background: var(--card-bg);
-  border-radius: 0.5rem;
+  border-radius: var(--radius);
 }
 
 .testimonial blockquote {
@@ -305,9 +315,27 @@ nav a:hover {
   object-fit: cover;
 }
 
+.testimonials.section {
+  min-height: auto;
+  padding-bottom: 0;
+}
+
+.testimonials.section .container {
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
 
 .contact.section {
+  min-height: auto;
   padding-bottom: 0;
+  padding-top: var(--contact-gap-top);
+}
+
+.contact.section .container {
+  padding-top: 0;
+  padding-bottom: var(--contact-gap-bottom);
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
 .contact .section-intro {
@@ -338,7 +366,7 @@ nav a:hover {
   color: var(--text);
   background: var(--input-bg);
   border: 1px solid var(--border);
-  border-radius: 0.5rem;
+  border-radius: var(--radius);
 }
 
 .contact-form input:focus,
@@ -361,7 +389,7 @@ nav a:hover {
   color: var(--bg);
   background: var(--text);
   border: none;
-  border-radius: 0.5rem;
+  border-radius: var(--radius);
   cursor: pointer;
 }
 
@@ -369,13 +397,107 @@ nav a:hover {
   opacity: 0.9;
 }
 
+footer .container {
+  padding-top: 0;
+  padding-bottom: 1.5rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.footer-copyright {
+  margin: 0;
+}
+
+.footer-social__link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.footer-social__link:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+.footer-social__link img {
+  display: block;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.weather-widget {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 1.25rem;
+  background: var(--card-bg);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.weather-widget--active {
+  background: var(--widget-active-bg);
+  box-shadow: var(--widget-shadow);
+}
+
+.weather-widget__icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  display: block;
+}
+
+.weather-widget__temp {
+  white-space: nowrap;
+}
+
+.weather-widget__city {
+  font-size: 0.8em;
+  opacity: var(--muted-opacity);
+}
+
 @media (min-width: 768px) {
   .section {
     padding: 4rem 0;
   }
 
-  .contact.section {
+  .about.section {
+    min-height: auto;
+    padding-top: 0;
+    align-items: flex-start;
+  }
+
+  .testimonials.section {
+    min-height: auto;
     padding-bottom: 0;
+  }
+
+  .testimonials.section .container {
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+
+  .contact.section {
+    min-height: auto;
+    padding-bottom: 0;
+    padding-top: var(--contact-gap-top);
+  }
+
+  .contact.section .container {
+    padding-top: 0;
+    padding-bottom: var(--contact-gap-bottom);
+    margin-top: 0;
+    margin-bottom: 0;
   }
 
   header {
@@ -525,8 +647,33 @@ nav a:hover {
     padding: 5rem 0;
   }
 
-  .contact.section {
+  .about.section {
+    min-height: auto;
+    padding-top: 0;
+    align-items: flex-start;
+  }
+
+  .testimonials.section {
+    min-height: auto;
     padding-bottom: 0;
+  }
+
+  .testimonials.section .container {
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+
+  .contact.section {
+    min-height: auto;
+    padding-bottom: 0;
+    padding-top: var(--contact-gap-top);
+  }
+
+  .contact.section .container {
+    padding-top: 0;
+    padding-bottom: var(--contact-gap-bottom);
+    margin-top: 0;
+    margin-bottom: 0;
   }
 
   header {
@@ -598,79 +745,14 @@ nav a:hover {
   }
 
   .footer-social__link img {
-    width: 48px;
-    height: 48px;
+    width: 54px;
+    height: 54px;
   }
-}
 
-footer .container {
-  padding-top: 0;
-  padding-bottom: 1.5rem;
-}
-
-.footer-inner {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-}
-
-.footer-copyright {
-  margin: 0;
-}
-
-
-.footer-social__link {
-  display: block;
-  color: inherit;
-  text-decoration: none;
-  transition: opacity 0.2s ease, transform 0.2s ease;
-}
-
-.footer-social__link:hover {
-  opacity: 0.8;
-  transform: scale(1.05);
-}
-
-.footer-social__link img {
-  display: block;
-  width: 32px;
-  height: 32px;
-  object-fit: contain;
-}
-
-.weather-widget {
-  display: flex;
-  align-items: center;
-  gap: 0.375rem;
-  padding: 0.25rem 0.625rem;
-  border-radius: 1.25rem;
-  background: var(--card-bg);
-  font-size: 0.9rem;
-  font-weight: 600;
-}
-
-.weather-widget--active {
-  background: var(--widget-active-bg);
-  box-shadow: var(--widget-shadow);
-}
-
-.weather-widget__icon {
-  width: 28px;
-  height: 28px;
-  object-fit: contain;
-  display: block;
-}
-
-.weather-widget__temp {
-  white-space: nowrap;
-}
-
-.weather-widget__city {
-  font-size: 0.8em;
-  opacity: var(--muted-opacity);
+  .footer-social__link--linkedin img {
+    height: 50px;
+    width: auto;
+  }
 }
 
 @media (max-width: 430px) {
