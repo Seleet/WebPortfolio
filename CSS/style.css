@@ -8,6 +8,8 @@
   --focus-ring: rgba(63, 25, 25, 0.5);
   --muted-opacity: 0.85;
   --nav-hover: rgba(63, 25, 25, 0.08);
+  --widget-active-bg: rgba(63, 25, 25, 0.1);
+  --widget-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
 }
 
 *,
@@ -17,10 +19,6 @@
   margin: 0;
   padding: 0;
 }
-
-/* * {
-  outline: 1px solid rgb(209, 206, 206);
-} */
 
 html {
   font-size: 16px;
@@ -490,8 +488,8 @@ footer .container {
 }
 
 .weather-widget--active {
-  background: rgba(63, 25, 25, 0.1);
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  background: var(--widget-active-bg);
+  box-shadow: var(--widget-shadow);
 }
 
 .weather-widget__icon {
