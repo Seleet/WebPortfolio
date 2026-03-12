@@ -29,6 +29,10 @@ The site acts as a collection of small frontend experiments and learning exercis
 - Interactive elements with JavaScript
 - Clean and simple UI
 - Organized project folders
+- Contact form via Formsubmit
+- Weather API via openweathermap.org
+- Images manipulated in Gimp
+  
 
 ---
 
