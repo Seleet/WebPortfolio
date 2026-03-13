@@ -1,6 +1,5 @@
 :root {
   --font: "DM Sans", system-ui, sans-serif;
-  /* 5 färger: bakgrund, text (+ rgb för opacity-varianten), input, opacity för tonad text */
   --bg: #f0eee7;
   --text: #3f1919;
   --text-rgb: 63, 25, 25;
