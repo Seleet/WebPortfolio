@@ -1,15 +1,11 @@
 :root {
   --font: "DM Sans", system-ui, sans-serif;
+  /* 5 färger: bakgrund, text (+ rgb för opacity-varianten), input, opacity för tonad text */
   --bg: #f0eee7;
   --text: #3f1919;
-  --card-bg: rgba(63, 25, 25, 0.06);
+  --text-rgb: 63, 25, 25;
   --input-bg: #fff;
-  --border: rgba(63, 25, 25, 0.25);
-  --focus-ring: rgba(63, 25, 25, 0.5);
   --muted-opacity: 0.85;
-  --nav-hover: rgba(63, 25, 25, 0.08);
-  --widget-active-bg: rgba(63, 25, 25, 0.1);
-  --widget-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
   --radius: 0.5rem;
   --contact-gap-top: 200px;
   --contact-gap-bottom: 100px;
@@ -116,7 +112,7 @@ header {
   font-weight: 600;
   color: var(--text);
   background: var(--bg);
-  border: 2px solid var(--border);
+  border: 2px solid rgba(var(--text-rgb), 0.25);
   border-radius: var(--radius);
   text-decoration: none;
   cursor: pointer;
@@ -168,7 +164,7 @@ nav a {
 }
 
 nav a:hover {
-  background-color: var(--nav-hover);
+  background-color: rgba(var(--text-rgb), 0.08);
 }
 
 .section {
@@ -204,7 +200,7 @@ nav a:hover {
 .skills-courses {
   margin-top: 1.5rem;
   padding-top: 1rem;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid rgba(var(--text-rgb), 0.25);
 }
 
 .skills-courses__title {
@@ -220,7 +216,7 @@ nav a:hover {
 .skills-courses__block + .skills-courses__block {
   margin-top: 1.5rem;
   padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid rgba(var(--text-rgb), 0.25);
 }
 
 .skills-courses__list {
@@ -326,7 +322,7 @@ nav a:hover {
 
 .skill-card {
   padding: 1rem;
-  background: var(--card-bg);
+  background: rgba(var(--text-rgb), 0.06);
   border-radius: var(--radius);
 }
 
@@ -381,7 +377,7 @@ nav a:hover {
   align-items: center;
   text-align: center;
   padding: 1.5rem;
-  background: var(--card-bg);
+  background: rgba(var(--text-rgb), 0.06);
   border-radius: var(--radius);
 }
 
@@ -460,13 +456,13 @@ nav a:hover {
   font-size: 1rem;
   color: var(--text);
   background: var(--input-bg);
-  border: 1px solid var(--border);
+  border: 1px solid rgba(var(--text-rgb), 0.25);
   border-radius: var(--radius);
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  outline: 2px solid var(--focus-ring);
+  outline: 2px solid rgba(var(--text-rgb), 0.5);
   outline-offset: 2px;
 }
 
@@ -537,14 +533,14 @@ footer .container {
   gap: 0.25rem;
   padding: 0.2rem 0.5rem;
   border-radius: 1.25rem;
-  background: var(--card-bg);
+  background: rgba(var(--text-rgb), 0.06);
   font-size: 0.8rem;
   font-weight: 600;
 }
 
 .weather-widget--active {
-  background: var(--widget-active-bg);
-  box-shadow: var(--widget-shadow);
+  background: rgba(var(--text-rgb), 0.1);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
 }
 
 .weather-widget__icon {
