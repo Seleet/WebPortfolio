@@ -30,7 +30,7 @@ The site acts as a collection of small frontend experiments and learning exercis
 - Clean and simple UI
 - Organized project folders
 - Contact form via Formsubmit
-- Weather API via openweathermap.org
+- Uses **OpenWeatherMap** API to fetch current weather for Höganäs.
 - Images manipulated in Gimp
   
 
