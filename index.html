@@ -50,14 +50,16 @@
               my own <span class="hero-emphasis">server</span> environment.
             </p>
             <div class="hero-buttons">
-              <a href="#about" class="hero-buttons__btn">Learn more about me</a>
+              <a href="#about" class="hero-buttons__btn btn btn--primary"
+                >Learn more about me</a
+              >
               <a
                 href="assets/cv.pdf"
-                class="hero-buttons__btn"
+                class="hero-buttons__btn btn"
                 download="Martin_Selin_CV.pdf"
                 >Download CV</a
               >
-              <a href="#contact" class="hero-buttons__btn">Contact me</a>
+              <a href="#contact" class="hero-buttons__btn btn">Contact me</a>
             </div>
           </div>
         </div>
@@ -321,7 +323,30 @@
                 use this server as the backend for future web and mobile app
                 projects.
               </p>
-              <a href="https://www.megadev.se/">View Project</a>
+              <div class="project-links">
+                <a
+                  href="https://www.megadev.se/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-links__btn btn btn--primary"
+                >
+                  Live demo
+                </a>
+                <a
+                  href="https://github.com/Seleet"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-links__btn btn"
+                >
+                  <img
+                    src="assets/githubsmall.png"
+                    alt=""
+                    class="project-links__icon"
+                    aria-hidden="true"
+                  />
+                  <span>GitHub</span>
+                </a>
+              </div>
             </div>
 
             <div class="project-image">
@@ -353,7 +378,29 @@
                 car, using sensors, cameras, and custom software to follow the
                 lane and maintain speed.
               </p>
-              <a href="#">View Project</a>
+              <div class="project-links">
+                <a
+                  href="#"
+                  class="project-links__btn btn"
+                  aria-disabled="true"
+                >
+                  Live demo (coming soon)
+                </a>
+                <a
+                  href="https://github.com/Seleet"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-links__btn btn"
+                >
+                  <img
+                    src="assets/githubsmall.png"
+                    alt=""
+                    class="project-links__icon"
+                    aria-hidden="true"
+                  />
+                  <span>GitHub</span>
+                </a>
+              </div>
             </div>
 
             <div class="project-image">
@@ -376,9 +423,30 @@
                 effects, grid layout, lists, tables, forms, and an embedded
                 Google Maps map.
               </p>
-              <a href="https://www.megadev.se/projects/basic/lessons/zoo/"
-                >View Project</a
-              >
+              <div class="project-links">
+                <a
+                  href="https://www.megadev.se/projects/basic/lessons/zoo/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-links__btn btn btn--primary"
+                >
+                  Live demo
+                </a>
+                <a
+                  href="https://github.com/Seleet"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-links__btn btn"
+                >
+                  <img
+                    src="assets/githubsmall.png"
+                    alt=""
+                    class="project-links__icon"
+                    aria-hidden="true"
+                  />
+                  <span>GitHub</span>
+                </a>
+              </div>
             </div>
 
             <div class="project-image">
@@ -460,10 +528,13 @@
           >
             <label for="name">Name</label>
             <input type="text" id="name" name="name" required />
+
             <label for="email">Email</label>
             <input type="email" id="email" name="email" required />
+
             <label for="message">Message</label>
             <textarea id="message" name="message" rows="5" required></textarea>
+
             <button type="submit" class="btn-submit">Send</button>
           </form>
         </div>

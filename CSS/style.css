@@ -103,8 +103,10 @@ header {
   gap: 0.75rem;
 }
 
-.hero-buttons__btn {
-  display: inline-block;
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   padding: 0.6rem 1.25rem;
   font-family: var(--font);
   font-size: 0.95rem;
@@ -121,17 +123,22 @@ header {
     transform 0.2s ease;
 }
 
-.hero-buttons__btn:first-child {
+.btn--primary {
   background: var(--text);
   color: var(--bg);
   border-color: var(--text);
 }
 
-.hero-buttons__btn:hover {
+.btn:hover {
   background: var(--text);
   color: var(--bg);
   border-color: var(--text);
   transform: translateY(-2px);
+}
+
+.hero-buttons__btn {
+  display: inline-flex;
+  align-items: center;
 }
 
 .hero-portrait {
@@ -359,6 +366,40 @@ nav a:hover {
 
 .portfolio .project:first-of-type {
   margin-top: 2.5rem;
+}
+
+.project-links {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.project-links__btn {
+  font-size: 0.9rem;
+  padding: 0.5rem 1rem;
+}
+
+.project-links__btn:hover {
+  transform: translateY(-1px);
+}
+
+.project-links__btn--muted {
+  opacity: var(--muted-opacity);
+  cursor: default;
+}
+
+.project-links__btn--muted:hover {
+  transform: none;
+  background: var(--bg);
+  color: var(--text);
+  border-color: rgba(var(--text-rgb), 0.25);
+}
+
+.project-links__icon {
+  width: 20px;
+  height: 20px;
+  display: block;
 }
 
 .project-image img {
